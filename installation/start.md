@@ -52,10 +52,10 @@ Also, each choice will show the number of installation steps to take, the less s
 # Three Installation Phases
 
 The installation is devided in three major phases:
- 1.  [Phase 1: Installing packages](installation/installation)
- 2.  [Phase 2: Preparing the environment](installation/preparing_the_environment)
- 3.  [Phase 3: Running B3](installation/running_b3)
+ 1.  [Phase 1: Installing packages](installation)
+ 2.  [Phase 2: Preparing the environment](preparing_the_environment)
+ 3.  [Phase 3: Running B3](running_b3)
 
 ----
 
-Take me to the next page -> [Phase 1: Installing packages](installation/installation)
+Take me to the next page -> [Phase 1: Installing packages](installation)
